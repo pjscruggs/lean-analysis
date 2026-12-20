@@ -1,0 +1,268 @@
+[
+  {
+    "release": "N",
+    "file": "lean.tar.gz",
+    "bytes": 239275554,
+    "sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+    "lean_files": 175187,
+    "lines": 17374215,
+    "join_in_order": [
+      "https://alpo.ge/lean.tar.gz.part01",
+      "https://alpo.ge/lean.tar.gz.part02",
+      "https://alpo.ge/lean.tar.gz.part03",
+      "https://alpo.ge/lean.tar.gz.part04",
+      "https://alpo.ge/lean.tar.gz.part05",
+      "https://alpo.ge/lean.tar.gz.part06",
+      "https://alpo.ge/lean.tar.gz.part07",
+      "https://alpo.ge/lean.tar.gz.part08",
+      "https://alpo.ge/lean.tar.gz.part09",
+      "https://alpo.ge/lean.tar.gz.part10",
+      "https://alpo.ge/lean.tar.gz.part11",
+      "https://alpo.ge/lean.tar.gz.part12",
+      "https://alpo.ge/lean.tar.gz.part13",
+      "https://alpo.ge/lean.tar.gz.part14"
+    ]
+  },
+  {
+    "release": "A",
+    "file": "Resolution_part1of8.tar.gz",
+    "bytes": 6735067,
+    "sha256": "0630df91a482292e0b3256b2e2f8918236bc727d9082c3c0c80caab65b356689",
+    "lean_files": 4326,
+    "lines": 507370,
+    "join_in_order": [
+      "https://raw.githubusercontent.com/CBirkbeck/resolutionOfSingularities/6658b17c23c2751d3e9affd7ec9cafe98db6a798/imports/Resolution_part1of8.tar.gz"
+    ]
+  },
+  {
+    "release": "A",
+    "file": "Resolution_part2of8.tar.gz",
+    "bytes": 6924159,
+    "sha256": "ac5ecf88d66ea21945f5cb007d5afea09ba87d2bb85688c07e271daec0eb04d1",
+    "lean_files": 4151,
+    "lines": 499107,
+    "join_in_order": [
+      "https://raw.githubusercontent.com/CBirkbeck/resolutionOfSingularities/6658b17c23c2751d3e9affd7ec9cafe98db6a798/imports/Resolution_part2of8.tar.gz"
+    ]
+  },
+  {
+    "release": "A",
+    "file": "Resolution_part3of8.tar.gz",
+    "bytes": 7150756,
+    "sha256": "8fcb9f15e7a4a922e1d6ca13345cf37657799cf398e6ab9f3b9109fd2616ba72",
+    "lean_files": 4806,
+    "lines": 493833,
+    "join_in_order": [
+      "https://raw.githubusercontent.com/CBirkbeck/resolutionOfSingularities/6658b17c23c2751d3e9affd7ec9cafe98db6a798/imports/Resolution_part3of8.tar.gz"
+    ]
+  },
+  {
+    "release": "A",
+    "file": "Resolution_part4of8.tar.gz",
+    "bytes": 7657884,
+    "sha256": "2fb9c566411cdf97834b25e45ea5800370ffc0e27121037824f550cab7ed979c",
+    "lean_files": 5695,
+    "lines": 600806,
+    "join_in_order": [
+      "https://raw.githubusercontent.com/CBirkbeck/resolutionOfSingularities/6658b17c23c2751d3e9affd7ec9cafe98db6a798/imports/Resolution_part4of8.tar.gz"
+    ]
+  },
+  {
+    "release": "A",
+    "file": "Resolution_part5of8.tar.gz",
+    "bytes": 6920376,
+    "sha256": "afe224d154327502725afb7c3203bf86e93274b006aa57b6dd52464b52f1dd47",
+    "lean_files": 4721,
+    "lines": 469674,
+    "join_in_order": [
+      "https://raw.githubusercontent.com/CBirkbeck/resolutionOfSingularities/6658b17c23c2751d3e9affd7ec9cafe98db6a798/imports/Resolution_part5of8.tar.gz"
+    ]
+  },
+  {
+    "release": "A",
+    "file": "Resolution_part6of8.tar.gz",
+    "bytes": 7927690,
+    "sha256": "fe515e20768032a7bc573df19fa3f96f2811d1bdc5f29ac51e5bf715247e9b9b",
+    "lean_files": 5885,
+    "lines": 561898,
+    "join_in_order": [
+      "https://raw.githubusercontent.com/CBirkbeck/resolutionOfSingularities/6658b17c23c2751d3e9affd7ec9cafe98db6a798/imports/Resolution_part6of8.tar.gz"
+    ]
+  },
+  {
+    "release": "A",
+    "file": "Resolution_part7of8.tar.gz",
+    "bytes": 8630586,
+    "sha256": "ed596fbfdfc92c1bde6db15127dfdb59492fd4c7f0def67651a8cd0871550820",
+    "lean_files": 5433,
+    "lines": 663321,
+    "join_in_order": [
+      "https://raw.githubusercontent.com/CBirkbeck/resolutionOfSingularities/6658b17c23c2751d3e9affd7ec9cafe98db6a798/imports/Resolution_part7of8.tar.gz"
+    ]
+  },
+  {
+    "release": "A",
+    "file": "Resolution_part8of8.tar.gz",
+    "bytes": 8286435,
+    "sha256": "357b239560323a23f5a705731541ea0e04aa8d109c70128a89d2fd986e04c8cb",
+    "lean_files": 3392,
+    "lines": 737992,
+    "join_in_order": [
+      "https://raw.githubusercontent.com/CBirkbeck/resolutionOfSingularities/6658b17c23c2751d3e9affd7ec9cafe98db6a798/imports/Resolution_part8of8.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part1of14.tar.gz",
+    "bytes": 16170119,
+    "sha256": "da4b01cfbdbbf320fd141933a33f5334154f95b62f0b72a9c8f19d246fbb6180",
+    "lean_files": 7255,
+    "lines": 997176,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part1of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part2of14.tar.gz",
+    "bytes": 16121458,
+    "sha256": "a21c642f909036f3fac05939bd00107906876ef12da9418b71fd67f7151eebbf",
+    "lean_files": 7224,
+    "lines": 1066527,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part2of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part3of14.tar.gz",
+    "bytes": 16015666,
+    "sha256": "4ce776c7c7aa7874e4425d5743c053ffdbe333d9acdfe96e3aad317213ca82ac",
+    "lean_files": 7590,
+    "lines": 1036626,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part3of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part4of14.tar.gz",
+    "bytes": 15986068,
+    "sha256": "2643141a539f1c9f9d21b97081d998a94dd85813c9edccdcc083c35690f131ef",
+    "lean_files": 7419,
+    "lines": 1126297,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part4of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part5of14.tar.gz",
+    "bytes": 16066256,
+    "sha256": "4babb6295a00d8ff4cfefddf096520d65634ef1d2355ed2f6ebe92f8b182b61a",
+    "lean_files": 7390,
+    "lines": 1043780,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part5of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part6of14.tar.gz",
+    "bytes": 16015421,
+    "sha256": "a815d8d127bf509d214a280e3ea23ef8b2837ab097872fd6442f25d440bde2cb",
+    "lean_files": 7375,
+    "lines": 1096977,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part6of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part7of14.tar.gz",
+    "bytes": 15912897,
+    "sha256": "cc06dc1c962f630d2ba1e245543e52f4e15fc0015298c1797317c3977b692ea5",
+    "lean_files": 7661,
+    "lines": 1093831,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part7of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part8of14.tar.gz",
+    "bytes": 15901937,
+    "sha256": "0cd3c09281effb05278b92b1b5ba99eac6683aa2649873fc8d4794abb8aabc2a",
+    "lean_files": 7727,
+    "lines": 1032575,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part8of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part9of14.tar.gz",
+    "bytes": 15941375,
+    "sha256": "2b7d50fa5566b997136edb1049bc09c027391863e7e8e3134dc9ff9fe72cd6db",
+    "lean_files": 7496,
+    "lines": 1056891,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part9of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part10of14.tar.gz",
+    "bytes": 15934111,
+    "sha256": "2806b4b5ab3f7917e134ec6f0e3a9e38f3cd87bc96474a455afed7efe46a40bc",
+    "lean_files": 7394,
+    "lines": 1053116,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part10of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part11of14.tar.gz",
+    "bytes": 16274753,
+    "sha256": "d2cef27a4339fd50c92153af5da89cd0a80a2a4b7ee61324eca3b7dd3fbc1d62",
+    "lean_files": 6360,
+    "lines": 1100472,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part11of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part12of14.tar.gz",
+    "bytes": 15718091,
+    "sha256": "824760f2607481c851d00aa8c5c52718ac53d715400694bda23120e6219d9334",
+    "lean_files": 7413,
+    "lines": 1062382,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part12of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part13of14.tar.gz",
+    "bytes": 16450079,
+    "sha256": "5ceffdf3e88272b03279575cdaa49d3f1ca27f0e8f9e2b16728a29fc29d44082",
+    "lean_files": 6112,
+    "lines": 915561,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part13of14.tar.gz"
+    ]
+  },
+  {
+    "release": "D",
+    "file": "Arithmetic_part14of14.tar.gz",
+    "bytes": 16442479,
+    "sha256": "9b63fb31bda2ae4f7b75dc930bd2264aeda842e34a2d6317429a74ce0baec8d8",
+    "lean_files": 6065,
+    "lines": 906720,
+    "join_in_order": [
+      "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part14of14.tar.gz"
+    ]
+  }
+]

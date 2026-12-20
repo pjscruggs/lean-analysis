@@ -1,0 +1,101 @@
+{
+  "inputs": {
+    "archives": 23,
+    "lean_files": 314077
+  },
+  "standard_file_pairs": {
+    "NE": 463,
+    "NS": 452,
+    "ND": 451,
+    "ES": 459,
+    "ED": 451,
+    "SD": 466
+  },
+  "imports": {
+    "files": 477,
+    "internal_imports": 5626,
+    "at_least_two": 416,
+    "strict": {
+      "pairs": 409,
+      "eligible": 99,
+      "ordered_before": 26,
+      "ordered_after": 98
+    },
+    "relaxed": {
+      "pairs": 471,
+      "eligible": 403,
+      "ordered_before": 39,
+      "ordered_after": 364
+    },
+    "standard": {
+      "pairs": 452,
+      "eligible": 296,
+      "ordered_before": 39,
+      "ordered_after": 281
+    },
+    "newly_ordered": 242,
+    "distinct_targets": 347,
+    "most_callers_per_target": 217,
+    "eligible_with_matched_caller": 287,
+    "exceptions": 15,
+    "exceptions_with_sorted_prefix": 14,
+    "exceptions_matching_unsorted_partner": 1,
+    "extra_imports": 56,
+    "extras_with_alternate_path": 56,
+    "ordered_under_shuffling": {
+      "minimum": 36,
+      "median": 63.0,
+      "maximum": 108
+    }
+  },
+  "layout": {
+    "four_way_file_groups": 448,
+    "with_block_matches": 435,
+    "four_way": {
+      "blocks": 5522,
+      "lines": 72373,
+      "blocks_with_long_lines_before": 2141,
+      "over_100_before": 5072,
+      "over_100_after": 0,
+      "max_before": 208,
+      "max_after": 100
+    },
+    "four_way_identical_gaps": {
+      "blocks": 5518,
+      "lines": 72311,
+      "blocks_with_long_lines_before": 2140,
+      "over_100_before": 5069,
+      "over_100_after": 0,
+      "max_before": 208,
+      "max_after": 100
+    },
+    "two_way": {
+      "blocks": 5689,
+      "lines": 76554,
+      "blocks_with_long_lines_before": 2297,
+      "over_100_before": 5834,
+      "over_100_after": 119,
+      "max_before": 208,
+      "max_after": 128
+    },
+    "shuffled_pairs": 3870,
+    "affected_lines": 10481,
+    "over_100_under_shuffling": {
+      "minimum": 237,
+      "median": 278.0,
+      "maximum": 324
+    }
+  },
+  "names": {
+    "headings_changed": 4017,
+    "headings_longer_in_N": 3640,
+    "repeated_S_headings": 163,
+    "multiple_N_spellings_across_files": 98,
+    "multiple_N_spellings_within_file": 0,
+    "candidate_D_codes": 4667,
+    "readable_elsewhere": 98,
+    "occurrences_supporting_S": 1393,
+    "occurrences_supporting_N": 0,
+    "occurrences_supporting_other": 0
+  }
+}
